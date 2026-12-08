@@ -1,0 +1,45 @@
+{
+  "command": [
+    "node",
+    "app.ts"
+  ],
+  "sample": [
+    "sample.json",
+    "3"
+  ],
+  "invalid": [
+    "invalid.json",
+    "3"
+  ],
+  "expected": [
+    {
+      "firstLabel": "LA 1",
+      "lastLabel": "LB 8",
+      "prefixes": [
+        "LA",
+        "LB"
+      ],
+      "count": 3,
+      "overTarget": false
+    },
+    {
+      "firstLabel": "ML 1",
+      "lastLabel": "ML 4",
+      "prefixes": [
+        "ML"
+      ],
+      "count": 4,
+      "overTarget": true
+    },
+    {
+      "firstLabel": "QA 1",
+      "lastLabel": "QZ 9",
+      "prefixes": [
+        "QA",
+        "QZ"
+      ],
+      "count": 3,
+      "overTarget": false
+    }
+  ]
+}

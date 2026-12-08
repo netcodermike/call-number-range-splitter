@@ -1,0 +1,42 @@
+[
+  {
+    "prefix": "LA",
+    "label": "LA 1"
+  },
+  {
+    "prefix": "LA",
+    "label": "LA 2"
+  },
+  {
+    "prefix": "LB",
+    "label": "LB 8"
+  },
+  {
+    "prefix": "ML",
+    "label": "ML 1"
+  },
+  {
+    "prefix": "ML",
+    "label": "ML 2"
+  },
+  {
+    "prefix": "ML",
+    "label": "ML 3"
+  },
+  {
+    "prefix": "ML",
+    "label": "ML 4"
+  },
+  {
+    "prefix": "QA",
+    "label": "QA 1"
+  },
+  {
+    "prefix": "QA",
+    "label": "QA 3"
+  },
+  {
+    "prefix": "QZ",
+    "label": "QZ 9"
+  }
+]
